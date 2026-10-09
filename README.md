@@ -1,19 +1,27 @@
-## Hi there 👋
-<p>
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=GatewayJ&show_icons=true&hide_title=true&hide_rank=true&hide=issues&count_private=true"/>
-    <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GatewayJ&layout=compact&langs_count=4&hide=javascript,html,css,php&count_private=true"/>
-</p>
-<!--
-**GatewayJ/GatewayJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm GatewayJ 👋
 
-Here are some ideas to get you started:
+I work on storage systems and AI agent infrastructure, primarily in **Rust** and **Go**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My open-source work spans S3 compatibility, streaming queries, storage reliability, Kubernetes operators, and agent runtimes.
+
+## Open-source contributions
+
+- **[RustFS](https://github.com/rustfs/rustfs)**  
+  S3-compatible object storage. Contributions include streaming S3 Select queries, Iceberg table catalog operations, and IAM/OIDC integration.  
+  [Example: bounded streaming for JSON queries](https://github.com/rustfs/rustfs/pull/6980)
+
+- **[S3chaos](https://github.com/rustfs/s3chaos)**  
+  Fault injection and recovery verification for S3-compatible storage. Contributions include availability checks, write verification, and fault-test workflows.  
+  [Example: verifying availability during storage faults](https://github.com/rustfs/s3chaos/pull/86)
+
+- **[RustFS Operator](https://github.com/rustfs/operator)**  
+  Kubernetes operations for RustFS. Contributions include bucket-policy reconciliation and handling Service IP-family changes.  
+  [Example: policy and network reconciliation](https://github.com/rustfs/operator/pull/235)
+
+- **[CSGClaw](https://github.com/OpenCSGs/csgclaw)**  
+  AI agent infrastructure. Contributions include runtime lifecycle management, Skills and MCP integration, and Feishu/Lark tooling.  
+  [Example: Skills and MCP lifecycle controls](https://github.com/OpenCSGs/csgclaw/pull/619)
+
+## Technologies
+
+Rust · Go · TypeScript · S3 · Kubernetes · Apache Iceberg · MCP
