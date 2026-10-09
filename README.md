@@ -18,10 +18,13 @@ My open-source work spans S3 compatibility, streaming queries, storage reliabili
   Kubernetes operations for RustFS. Contributions include bucket-policy reconciliation and handling Service IP-family changes.  
   [Example: policy and network reconciliation](https://github.com/rustfs/operator/pull/235)
 
-- **[CSGClaw](https://github.com/OpenCSGs/csgclaw)**  
-  AI agent infrastructure. Contributions include runtime lifecycle management, Skills and MCP integration, and Feishu/Lark tooling.  
-  [Example: Skills and MCP lifecycle controls](https://github.com/OpenCSGs/csgclaw/pull/619)
+- **[ColdStore](https://github.com/Demoio/coldstore)**  
+  S3-compatible cold archival storage backed by tape. Contributions include archive and restore workflows, metadata consistency, and cache capacity handling.  
+  [Example: hardening cold archive consistency](https://github.com/Demoio/coldstore/pull/8)
+
+- **[Xuanniao](https://github.com/GatewayJ/Xuanniao)**  
+  A local-first Markdown workspace for branching document discussions with Codex. Includes reference snapshots, reviewed document changes, and task execution.
 
 ## Technologies
 
-Rust · Go · TypeScript · S3 · Kubernetes · Apache Iceberg · MCP
+Rust · Go · TypeScript · S3 · Kubernetes
