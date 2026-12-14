@@ -4,13 +4,11 @@ I work on storage systems and AI agent infrastructure, primarily in **Rust** and
 
 My open-source work spans S3 compatibility, streaming queries, storage reliability, Kubernetes operators, and agent runtimes.
 
-## [DJ Console](https://github.com/GatewayJ/dj-console)
-
-I built DJ Console and extended the JuiceFS client (`djfs`) so people can share a filesystem across laptops and remote servers. An administrator issues a token for the volume in the web console. With that token, users can mount the volume as a local directory and use their usual tools to read and edit shared files.
-
-The metadata service stores file names, directories, and permissions in PostgreSQL and keeps database credentials on the server. Clients use temporary credentials scoped to the volume to read and write file contents directly in RustFS or another S3-compatible object store.
-
 ## Open-source contributions
+
+- **[DJ Console](https://github.com/GatewayJ/dj-console)**  
+  A web console for JuiceFS volumes backed by PostgreSQL and S3-compatible object storage such as RustFS. I added token-based mounts to the `djfs` client so laptops and remote servers can access the same files through a local directory.  
+  [Example: mounting a shared volume with a token](https://github.com/GatewayJ/dj-console/#使用卷-token-挂载)
 
 - **[RustFS](https://github.com/rustfs/rustfs)**  
   S3-compatible object storage. Contributions include streaming S3 Select queries, Iceberg table catalog operations, and IAM/OIDC integration.  
